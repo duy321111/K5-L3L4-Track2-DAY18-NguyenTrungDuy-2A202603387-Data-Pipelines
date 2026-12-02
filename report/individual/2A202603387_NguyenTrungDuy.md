@@ -6,7 +6,7 @@
 - MSSV: 2A202603387
 - Lớp: K5 - L3/L4 - Track2
 - Repo bài nộp: `https://github.com/duy321111/K5-L3L4-Track2-DAY18-NguyenTrungDuy-2A202603387-Data-Pipelines`
-- Commit được nộp: *(điền mã commit sau khi commit)*
+- Commit được nộp: `8c61dde` (commit code + log bài làm)
 - Môi trường chạy: Windows 11, Python 3.12.10, `pytest==8.4.2` (chạy trong `.venv`)
 
 ## 2. Tóm tắt cách làm
